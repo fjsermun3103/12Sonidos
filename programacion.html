@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programación didáctica · Los 12 sonidos de Granada</title>
+  <meta name="description" content="Las 12 unidades didácticas de Música de 1.º de ESO con Granada como eje temático.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/layout.js" defer></script>
+  <script src="js/sonidos.js" defer></script>
+</head>
+<body data-page="programacion">
+  <div id="site-header"></div>
+
+  <main id="contenido">
+    <header class="page-hero azulejo">
+      <div class="container">
+        <nav class="migas" aria-label="Migas de pan"><a href="index.html">Inicio</a> <span>/</span> <span>Programación didáctica</span></nav>
+        <span class="eyebrow">Eje temático</span>
+        <h1>Los 12 sonidos de Granada</h1>
+        <p>Doce unidades didácticas, doce rincones de la ciudad. Como las doce notas de la escala cromática, cada unidad tiene su propio sonido: pulsa <em>Escuchar</em> en cada una o tócalas todas seguidas.</p>
+      </div>
+    </header>
+
+    <section class="bloque">
+      <div class="container">
+        <div class="botones" style="margin:0 0 2.5rem">
+          <button class="btn btn-primario" id="tocar-todos" type="button">▶ Tocar los 12 sonidos</button>
+          <a class="btn btn-secundario" href="sda-presentacion.html">Ir a la situación de aprendizaje (UD 11)</a>
+        </div>
+
+        <!-- Las tarjetas se generan desde js/sonidos.js -->
+        <div class="sonidos" id="sonidos"></div>
+
+        <p class="nota" style="margin-top:2rem">La unidad 11 está desarrollada como situación de aprendizaje completa.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Los 12 sonidos de Granada · Música 1.º ESO</title>
+  <meta name="description" content="Programación de Música para 1.º de ESO con Granada como eje temático. Situación de aprendizaje de la Unidad 11: Granada suena en el siglo XXI.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/layout.js" defer></script>
+</head>
+<body data-page="inicio">
+  <div id="site-header"></div>
+
+  <main id="contenido">
+    <!-- ============ HERO con el paisaje de Granada ============ -->
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Programación de Música · 1.º ESO · Andalucía</span>
+        <h1>Los 12 sonidos<br>de Granada</h1>
+        <p class="lead">Doce unidades didácticas que recorren la música a través de los rincones, los ecos y las tradiciones de Granada: del murmullo de las fuentes de la Alhambra a los <em>beats</em> urbanos del siglo XXI.</p>
+        <div class="botones">
+          <a class="btn btn-primario" href="programacion.html">▶ Escuchar los 12 sonidos</a>
+          <a class="btn btn-secundario" href="sda-presentacion.html">Situación de aprendizaje · UD 11</a>
+        </div>
+      </div>
+
+      <!-- Ilustración propia: Sierra Nevada, la Alhambra y el Albaicín -->
+      <svg class="hero-paisaje" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <pattern id="almenas" width="10" height="7" patternUnits="userSpaceOnUse">
+            <rect width="6" height="7" fill="#c9653f"/>
+          </pattern>
+          <pattern id="almenas-osc" width="10" height="7" patternUnits="userSpaceOnUse">
+            <rect width="6" height="7" fill="#a94f31"/>
+          </pattern>
+        </defs>
+
+        <!-- Sol y pentagrama en el cielo -->
+        <circle cx="1170" cy="95" r="62" fill="#fff1d6" opacity=".75"/>
+        <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.4">
+          <path d="M880 30 C1000 10 1120 50 1440 20"/>
+          <path d="M880 40 C1000 20 1120 60 1440 30"/>
+          <path d="M880 50 C1000 30 1120 70 1440 40"/>
+          <path d="M880 60 C1000 40 1120 80 1440 50"/>
+          <path d="M880 70 C1000 50 1120 90 1440 60"/>
+        </g>
+        <g fill="#fff" fill-opacity=".55">
+          <ellipse cx="960" cy="44" rx="6" ry="4.5" transform="rotate(-20 960 44)"/><rect x="965" y="16" width="1.6" height="28"/>
+          <ellipse cx="1030" cy="49" rx="6" ry="4.5" transform="rotate(-20 1030 49)"/><rect x="1035" y="21" width="1.6" height="28"/>
+          <ellipse cx="1290" cy="38" rx="6" ry="4.5" transform="rotate(-20 1290 38)"/><rect x="1295" y="10" width="1.6" height="28"/>
+        </g>
+
+        <!-- Sierra Nevada -->
+        <path d="M0 175 L120 125 L210 150 L330 85 L420 130 L520 70 L610 120 L720 95 L840 140 L960 75 L1060 120 L1180 55 L1290 110 L1440 85 V320 H0Z" fill="#ecd3bc"/>
+        <g fill="#fffaf2">
+          <path d="M305 99 L330 85 L356 100 L342 97 L330 104 L318 97Z"/>
+          <path d="M494 85 L520 70 L548 86 L532 82 L520 90 L507 82Z"/>
+          <path d="M934 89 L960 75 L988 90 L972 86 L960 94 L947 86Z"/>
+          <path d="M1150 72 L1180 55 L1212 73 L1195 69 L1180 78 L1166 69Z"/>
+        </g>
+
+        <!-- Colina de la Sabika -->
+        <path d="M0 255 C200 225 380 205 560 207 C760 210 900 195 1100 215 C1250 232 1350 242 1440 248 V320 H0Z" fill="#b5573a"/>
+
+        <!-- La Alhambra -->
+        <g>
+          <rect x="430" y="186" width="720" height="26" fill="#c9653f"/>
+          <rect x="430" y="179" width="720" height="7" fill="url(#almenas)"/>
+          <!-- Torre de la Vela y Alcazaba -->
+          <rect x="440" y="146" width="52" height="66" fill="#d1714a"/>
+          <rect x="440" y="139" width="52" height="7" fill="url(#almenas)"/>
+          <rect x="502" y="164" width="32" height="48" fill="#a94f31"/>
+          <rect x="502" y="157" width="32" height="7" fill="url(#almenas-osc)"/>
+          <rect x="560" y="170" width="38" height="42" fill="#d1714a"/>
+          <!-- Torre de Comares -->
+          <rect x="752" y="124" width="74" height="88" fill="#d1714a"/>
+          <rect x="752" y="117" width="74" height="7" fill="url(#almenas)"/>
+          <rect x="800" y="124" width="26" height="88" fill="#bb5c39"/>
+          <g fill="#7a3322">
+            <path d="M768 150 v-8 a5 5 0 0 1 10 0 v8z"/>
+            <path d="M784 150 v-8 a5 5 0 0 1 10 0 v8z"/>
+            <path d="M776 175 v-10 a6 6 0 0 1 12 0 v10z"/>
+          </g>
+          <!-- Palacios y tejados -->
+          <path d="M640 176 l16 -12 h56 l16 12z" fill="#8e3b25"/>
+          <rect x="640" y="176" width="88" height="36" fill="#d78058"/>
+          <!-- Palacio de Carlos V -->
+          <rect x="860" y="160" width="112" height="52" fill="#e3a47c"/>
+          <g fill="#b8704d"><rect x="872" y="172" width="8" height="12"/><rect x="892" y="172" width="8" height="12"/><rect x="912" y="172" width="8" height="12"/><rect x="932" y="172" width="8" height="12"/><rect x="952" y="172" width="8" height="12"/></g>
+          <!-- Torres del recinto -->
+          <rect x="1000" y="158" width="36" height="54" fill="#d1714a"/>
+          <rect x="1000" y="151" width="36" height="7" fill="url(#almenas)"/>
+          <rect x="1080" y="168" width="30" height="44" fill="#a94f31"/>
+          <rect x="1080" y="161" width="30" height="7" fill="url(#almenas-osc)"/>
+        </g>
+
+        <!-- Cipreses -->
+        <g fill="#2e5e4e">
+          <ellipse cx="620" cy="190" rx="7" ry="26"/>
+          <ellipse cx="740" cy="192" rx="6" ry="22"/>
+          <ellipse cx="988" cy="188" rx="7" ry="28"/>
+          <ellipse cx="1130" cy="196" rx="6" ry="22"/>
+          <ellipse cx="1166" cy="200" rx="7" ry="26"/>
+          <ellipse cx="395" cy="214" rx="7" ry="26"/>
+        </g>
+
+        <!-- Albaicín: casas encaladas (mismo color crema que la página) -->
+        <g fill="#faf5ec">
+          <rect x="0" y="300" width="1440" height="30"/>
+          <rect x="0" y="268" width="90" height="60"/>
+          <rect x="80" y="252" width="72" height="70"/>
+          <rect x="145" y="274" width="100" height="50"/>
+          <rect x="240" y="260" width="62" height="62"/>
+          <rect x="295" y="279" width="112" height="45"/>
+          <rect x="400" y="267" width="76" height="55"/>
+          <rect x="470" y="286" width="120" height="40"/>
+          <rect x="585" y="292" width="150" height="30"/>
+          <rect x="730" y="294" width="160" height="30"/>
+          <rect x="885" y="284" width="92" height="40"/>
+          <rect x="970" y="270" width="72" height="52"/>
+          <rect x="1035" y="278" width="112" height="45"/>
+          <rect x="1162" y="222" width="28" height="100"/>
+          <rect x="1140" y="262" width="82" height="60"/>
+          <rect x="1215" y="272" width="100" height="50"/>
+          <rect x="1310" y="256" width="72" height="66"/>
+          <rect x="1375" y="268" width="70" height="55"/>
+        </g>
+        <g fill="#c2603a">
+          <path d="M0 268 l8 -9 h74 l8 9z"/>
+          <path d="M80 252 l9 -10 h54 l9 10z"/>
+          <path d="M145 274 l9 -9 h82 l9 9z"/>
+          <path d="M295 279 l9 -9 h94 l9 9z"/>
+          <path d="M470 286 l9 -9 h102 l9 9z"/>
+          <path d="M885 284 l8 -8 h76 l8 8z"/>
+          <path d="M1035 278 l9 -9 h94 l9 9z"/>
+          <path d="M1160 222 l16 -16 l16 16z"/>
+          <path d="M1215 272 l9 -9 h82 l9 9z"/>
+          <path d="M1375 268 l8 -9 h54 l8 9z"/>
+        </g>
+        <!-- Ventanas y campanario (San Nicolás) -->
+        <g fill="#13294b" fill-opacity=".55">
+          <path d="M1170 248 v-8 a6 6 0 0 1 12 0 v8z"/>
+          <path d="M104 285 v-8 a5 5 0 0 1 10 0 v8z"/>
+          <path d="M262 290 v-8 a5 5 0 0 1 10 0 v8z"/>
+          <path d="M428 293 v-8 a5 5 0 0 1 10 0 v8z"/>
+          <path d="M1000 296 v-8 a5 5 0 0 1 10 0 v8z"/>
+          <path d="M1334 284 v-8 a5 5 0 0 1 10 0 v8z"/>
+        </g>
+        <g fill="#2e5e4e">
+          <ellipse cx="232" cy="262" rx="7" ry="24"/>
+          <ellipse cx="1132" cy="262" rx="7" ry="26"/>
+        </g>
+      </svg>
+    </section>
+
+    <!-- ============ EJE TEMÁTICO ============ -->
+    <section class="bloque">
+      <div class="container">
+        <div class="intro-seccion revelar">
+          <span class="eyebrow">El eje temático</span>
+          <h2>Una ciudad que se escucha</h2>
+          <p>Granada es el hilo conductor de todo el curso. Cada unidad didáctica es uno de sus «sonidos»: un lugar, una tradición o una época de la ciudad que sirve de puerta de entrada a un bloque de contenidos de la materia de Música.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h3l3-7 4 14 3-9 2 2h3"/></svg></div>
+            <h3>Escuchar</h3>
+            <p>Del silencio y los paisajes sonoros a las cualidades del sonido, con el eco de la Alhambra y el murmullo de sus fuentes.</p>
+          </article>
+          <article class="card revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
+            <h3>Interpretar</h3>
+            <p>Lenguaje musical, pulso, voz e instrumentos: del latido del Darro al canto del Albaicín y la organología granadina.</p>
+          </article>
+          <article class="card revelar">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l2.6 5.4 5.9.9-4.3 4.1 1 5.9L12 16.5 6.8 19.3l1-5.9L3.5 9.3l5.9-.9z"/></svg></div>
+            <h3>Crear y valorar</h3>
+            <p>Patrimonio del Sacromonte, de los trovadores a Manuel de Falla, la Granada urbana del siglo XXI y una creación final propia.</p>
+          </article>
+        </div>
+        <div class="botones revelar">
+          <a class="btn btn-secundario" href="programacion.html">Ver las 12 unidades →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SITUACIÓN DE APRENDIZAJE DESTACADA ============ -->
+    <section class="bloque arena">
+      <div class="container">
+        <div class="intro-seccion revelar">
+          <span class="eyebrow">Situación de aprendizaje · Unidad 11</span>
+          <h2>Granada suena en el siglo XXI</h2>
+          <p>Reto cooperativo <strong>«La banda urbana: patrimonio musical urbano granadino»</strong>: investigar a los artistas urbanos de Granada, elegir por votación tres canciones y convertir el aula en una banda que las interpreta y graba en directo.</p>
+        </div>
+
+        <dl class="ficha revelar">
+          <div><dt>Curso / materia</dt><dd>1.º ESO · Música</dd></div>
+          <div><dt>Unidad didáctica</dt><dd>Unidad 11</dd></div>
+          <div><dt>Temporalización</dt><dd>30/03/2027 – 23/04/2027</dd></div>
+          <div><dt>Sesiones</dt><dd>8 sesiones</dd></div>
+        </dl>
+
+        <div class="grid grid-4" style="margin-top:2rem">
+          <a class="card revelar" href="sda-presentacion.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div>
+            <h3>Presentación</h3><p>Datos generales, justificación y producto final.</p>
+          </a>
+          <a class="card revelar" href="sda-concrecion.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+            <h3>Concreción curricular</h3><p>Objetivos, competencias, saberes y criterios.</p>
+          </a>
+          <a class="card revelar" href="sda-secuenciacion.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+            <h3>Secuenciación</h3><p>Las 8 sesiones, del primer beat al concierto.</p>
+          </a>
+          <a class="card revelar" href="sda-metodologia.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></div>
+            <h3>Metodología</h3><p>ABP, tutoría, fomento lector, taller y salida a la OCG.</p>
+          </a>
+          <a class="card revelar" href="sda-planes.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+            <h3>Planes y ODS</h3><p>Programas, interdisciplinariedad y Agenda 2030.</p>
+          </a>
+          <a class="card revelar" href="sda-diversidad.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/></svg></div>
+            <h3>Diversidad (DUA)</h3><p>Medidas para altas capacidades y dislexia.</p>
+          </a>
+          <a class="card revelar" href="sda-evaluacion.html">
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
+            <h3>Evaluación</h3><p>Evidencias, instrumentos y rúbrica graduada.</p>
+          </a>
+          <a class="card destacada revelar" href="docs/situacion-de-aprendizaje.pdf" download>
+            <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div>
+            <h3>Documento completo</h3><p>Descarga la situación de aprendizaje en PDF.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
