@@ -47,6 +47,8 @@ function pintarCabecera(paginaActual) {
       <nav class="nav" id="nav-principal" aria-label="Principal">
         <ul>
           <li><a href="index.html"${actual("inicio")}>Inicio</a></li>
+          <li><a href="equipo.html"${actual("equipo")}>Nuestro equipo</a></li>
+          <li><a href="contexto.html"${actual("contexto")}>Contexto</a></li>
           <li><a href="programacion.html"${actual("programacion")}>Programación didáctica</a></li>
           <li class="dropdown${enSda ? " activo" : ""}">
             <button aria-expanded="false" aria-haspopup="true">Situación de aprendizaje ${CHEVRON}</button>
@@ -67,7 +69,7 @@ function pintarPie() {
     <div class="container">
       <div>
         <p class="marca-pie">Los 12 sonidos de Granada</p>
-        <p>Programación de Música para 1.º de ESO (Andalucía · LOMLOE).<br>
+        <p>Programación de Música para 1.º de ESO (Andalucía · LOMLOE), elaborada por <a href="equipo.html">estudiantes del Máster de Profesorado de Música de la UGR (Grupo 8)</a> para el <a href="contexto.html">Colegio Juan XXIII Zaidín</a>.<br>
         Situación de aprendizaje de la Unidad 11: <em>Granada suena en el siglo XXI</em>.</p>
         <p><a href="docs/situacion-de-aprendizaje.pdf" download>⬇ Descargar la SdA en PDF</a></p>
       </div>

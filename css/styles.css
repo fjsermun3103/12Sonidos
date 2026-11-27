@@ -118,7 +118,7 @@ p { margin: 0 0 1em; }
 
 .menu-toggle { display: none; }
 
-@media (max-width: 860px) {
+@media (max-width: 1080px) {
   .menu-toggle {
     display: inline-flex; background: var(--nazari); color: #fff;
     border: 0; border-radius: 999px; padding: .55rem 1rem; font: 600 .9rem var(--f-texto); cursor: pointer;
@@ -289,6 +289,11 @@ a.card:hover { transform: translateY(-4px); box-shadow: var(--sombra); color: in
 .btn-sonar:hover { background: var(--oro-claro); }
 .sonido.sonando { box-shadow: 0 0 0 4px var(--oro-claro), var(--sombra); }
 
+.sonido .progreso { width: 100%; margin-top: .8rem; }
+.barra-audio { height: 8px; background: var(--arena); border-radius: 999px; overflow: hidden; cursor: pointer; }
+.barra-audio span { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--oro), var(--granate)); transition: width .25s linear; }
+.sonido .tiempo { display: block; font-size: .78rem; color: var(--gris); margin-top: .3rem; font-variant-numeric: tabular-nums; }
+
 .sonido.actual { border: 2px solid var(--granate); background: linear-gradient(180deg, #fff4f0, #fff 60%); }
 .sonido.actual .num { background: var(--granate); color: #fff; }
 .sonido .badge {
@@ -365,6 +370,61 @@ table ul { margin: 0; padding-left: 1.1rem; }
 .sda-nav .sig { text-align: right; }
 
 .nota { font-size: .88rem; color: var(--gris); font-style: italic; }
+
+/* ======================== EQUIPO ======================== */
+.texto-largo { max-width: 48rem; font-size: 1.06rem; }
+.texto-largo p { margin-bottom: 1.1em; }
+.cita {
+  border-left: 4px solid var(--oro); background: #fff; border-radius: 0 var(--radio) var(--radio) 0;
+  padding: 1.4rem 1.6rem; font-family: var(--f-titulo); font-size: 1.2rem; line-height: 1.5; color: var(--nazari);
+}
+.equipo { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 360px)); justify-content: center; gap: 1.6rem; }
+.miembro { background: #fff; border: 1px solid var(--linea); border-radius: 160px 160px var(--radio) var(--radio); overflow: hidden; }
+.miembro img {
+  width: 100%; height: auto; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: center 18%;
+  border-radius: 160px 160px 0 0; background: var(--arena);
+}
+.miembro .datos { padding: 1.4rem 1.5rem 1.6rem; }
+.miembro h3 { margin-bottom: .2rem; }
+.miembro .origen { font-size: .85rem; color: var(--granate); font-weight: 600; margin-bottom: .8rem; display: block; }
+.miembro p { font-size: .95rem; color: var(--gris); }
+
+/* ======================== CONTEXTO / GALERÍA ======================== */
+.datos-centro { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; }
+.dato { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.1rem 1.2rem; }
+.dato b { display: block; font: 700 1.6rem var(--f-titulo); color: var(--granate); line-height: 1.1; }
+.dato span { font-size: .88rem; color: var(--gris); }
+
+.foto { margin: 0; position: relative; border-radius: var(--radio); overflow: hidden; background: var(--arena); }
+.foto button { all: unset; display: block; width: 100%; cursor: zoom-in; }
+.foto button:focus-visible { outline: 3px solid var(--oro); outline-offset: -3px; }
+.foto img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .4s; }
+.foto:hover img { transform: scale(1.04); }
+.foto figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem 1rem .8rem;
+  background: linear-gradient(transparent, rgba(19, 41, 75, .85)); color: #fff; font-size: .9rem; font-weight: 600;
+  pointer-events: none;
+}
+.musica-destacada { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.2rem; }
+.musica-destacada .foto:first-child { grid-row: span 2; }
+.musica-destacada .foto:first-child button { height: 100%; }
+.musica-destacada .foto:first-child img { aspect-ratio: auto; height: 100%; }
+.musica-destacada figcaption { font-size: 1rem; }
+@media (max-width: 760px) {
+  .musica-destacada { grid-template-columns: 1fr; }
+  .musica-destacada .foto:first-child { grid-row: auto; }
+  .musica-destacada .foto:first-child img { aspect-ratio: 4 / 3; }
+}
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+
+.visor { border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); }
+.visor::backdrop { background: rgba(19, 41, 75, .9); }
+.visor img { max-height: 82vh; width: auto; margin: 0 auto; border-radius: 12px; }
+.visor p { color: #fff; text-align: center; margin: .8rem 0 0; font-weight: 600; }
+.visor .cerrar {
+  position: fixed; top: 1rem; right: 1rem; width: 44px; height: 44px; border-radius: 50%;
+  border: 0; background: #fff; color: var(--nazari); font-size: 1.4rem; cursor: pointer;
+}
 
 /* ======================== PIE ======================== */
 .site-footer { color: #e8dcc6; padding: 3rem 0 2rem; }
