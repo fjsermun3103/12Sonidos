@@ -18,7 +18,8 @@ situación de aprendizaje de la Unidad 11, *Granada suena en el siglo XXI*.
 | `js/galeria.js` | Visor de fotos ampliadas (página Contexto) |
 | `audio/` | Un audio por unidad (`unidad-01.mp3` … `unidad-12.mp3`) |
 | `img/centro/`, `img/equipo/` | Fotos del centro y del equipo |
-| `docs/situacion-de-aprendizaje.pdf` | PDF original para descargar |
+| `docs/sda-extendida.pdf`, `docs/sda-reducida.pdf` | La SdA en PDF (versión extendida y reducida) |
+| `docs/plan-*.pdf`, `docs/reglamento-*.pdf` | Plan del Centro (enlazados desde Contexto) |
 
 ## Verla en local
 

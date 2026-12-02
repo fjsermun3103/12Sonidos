@@ -206,6 +206,17 @@ section.bloque.arena { background: var(--arena); }
 a.card { text-decoration: none; color: inherit; transition: transform .18s, box-shadow .18s; display: block; }
 a.card:hover { transform: translateY(-4px); box-shadow: var(--sombra); color: inherit; }
 
+/* Botones de las dos versiones de la SdA (extendida / reducida) */
+.docs-sda { display: flex; flex-direction: column; gap: .6rem; margin-top: .9rem; }
+.docs-sda .btn { padding: .55rem 1rem; font-size: .9rem; justify-content: center; text-align: center; white-space: nowrap; }
+
+/* Etiqueta de formato en las tarjetas que enlazan a documentos */
+.doc-meta {
+  display: inline-block; margin-top: .9rem; padding: .2rem .65rem; border-radius: 999px;
+  font: 600 .72rem var(--f-texto); letter-spacing: .08em; text-transform: uppercase;
+  background: var(--oro-claro); color: var(--granate);
+}
+
 .icono {
   width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center;
   background: var(--oro-claro); color: var(--granate); margin-bottom: 1rem;
