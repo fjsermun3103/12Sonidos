@@ -71,7 +71,7 @@ function pintarPie() {
         <p class="marca-pie">Los 12 sonidos de Granada</p>
         <p>Programación de Música para 1.º de ESO (Andalucía · LOMLOE), elaborada por <a href="equipo.html">estudiantes del Máster de Profesorado de Música de la UGR (Grupo 8)</a> para el <a href="contexto.html">Colegio Juan XXIII Zaidín</a>.<br>
         Situación de aprendizaje de la Unidad 11: <em>Granada suena en el siglo XXI</em>.</p>
-        <p>SdA en PDF: <a href="docs/sda-extendida.pdf" target="_blank" rel="noopener">versión extendida</a> · <a href="docs/sda-reducida.pdf" target="_blank" rel="noopener">versión reducida</a></p>
+        <p>⬇ Descargar la SdA en PDF: <a href="docs/sda-extendida.pdf" download="SdA Granada suena en el siglo XXI - version extendida.pdf">versión extendida</a> · <a href="docs/sda-reducida.pdf" download="SdA Granada suena en el siglo XXI - version reducida.pdf">versión reducida</a></p>
       </div>
       <div><h4>Situación de aprendizaje</h4><ul>${enlaces}</ul></div>
       <div><h4>&nbsp;</h4><ul>${enlaces2}</ul></div>
