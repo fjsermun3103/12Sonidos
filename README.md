@@ -32,7 +32,7 @@ Es una web de contenido estático, así que React o un generador de sitios solo 
 | Problema | Solución |
 |---|---|
 | La cabecera, el pie y la navegación se repiten en 11 páginas | `js/layout.js` los genera a partir del atributo `data-page` del `<body>`: un solo sitio que editar, sin herramientas de plantillas |
-| 12 audios que pesan unos 180 MB entre todos | Un único objeto `Audio` compartido con `preload="none"`: no se descarga nada hasta que se pulsa *Escuchar*, y al reproducir una unidad se para la anterior |
+| 12 audios que no deben ralentizar la carga de la página | Un único objeto `Audio` compartido con `preload="none"`: no se descarga nada hasta que se pulsa *Escuchar*, y al reproducir una unidad se para la anterior |
 | Animaciones al hacer scroll sin penalizar el rendimiento | `IntersectionObserver` en lugar de escuchar el evento `scroll`, y se respeta `prefers-reduced-motion` |
 | Visor de fotos accesible | Elemento nativo `<dialog>` con `showModal()`: el foco, la tecla Esc y el fondo vienen incluidos sin librerías |
 | Que funcione tanto en `/12Sonidos/` como en un dominio propio | Todas las rutas son relativas |

@@ -7,17 +7,17 @@
 
 const UNIDADES = [
   { n: 1,  titulo: "Sonidos secretos «granadinos»",     centro: "Sonido, silencio y paisajes sonoros",                          audio: "audio/unidad-01.mp3" },
-  { n: 2,  titulo: "El eco de la Alhambra",             centro: "Cualidades del sonido",                                        audio: "audio/unidad-02.mp3" },
-  { n: 3,  titulo: "El código musical nazarí",          centro: "Notación musical y primeros elementos del lenguaje musical",  audio: "audio/unidad-03.m4a" },
+  { n: 2,  titulo: "El eco de la Alhambra",             centro: "Cualidades del sonido",                                        audio: "audio/unidad-02.wav" },
+  { n: 3,  titulo: "El código musical nazarí",          centro: "Notación musical y primeros elementos del lenguaje musical",  audio: "audio/unidad-03.wav" },
   { n: 4,  titulo: "El latido del Darro",               centro: "Pulso, acento y compás",                                       audio: "audio/unidad-04.mp3" },
   { n: 5,  titulo: "El murmullo de las fuentes",        centro: "Melodías y armonías",                                          audio: "audio/unidad-05.mp3" },
-  { n: 6,  titulo: "El canto del Albaicín",             centro: "Expresión vocal e interpretación",                             audio: "audio/unidad-06.mp3" },
-  { n: 7,  titulo: "OrGranalogía",                      centro: "Organología en Granada",                                       audio: "audio/unidad-07.mp3" },
+  { n: 6,  titulo: "El canto del Albaicín",             centro: "Expresión vocal e interpretación",                             audio: "audio/unidad-06.wav" },
+  { n: 7,  titulo: "OrGranalogía",                      centro: "Organología en Granada",                                       audio: "audio/unidad-07.wav" },
   { n: 8,  titulo: "El Sacromonte",                     centro: "Patrimonio musical (andaluz)",                                 audio: "audio/unidad-08.mp3" },
-  { n: 9,  titulo: "Unión musical",                     centro: "Cultura musical en Granada",                                   audio: "audio/unidad-09.mp3" },
+  { n: 9,  titulo: "Unión musical",                     centro: "Cultura musical en Granada",                                   audio: "audio/unidad-09.wav" },
   { n: 10, titulo: "De los trovadores a Manuel de Falla", centro: "Recorrido histórico musical",                                audio: "audio/unidad-10.mp3" },
   { n: 11, titulo: "Granada suena en el siglo XXI",     centro: "Música urbana actual",                                         audio: "audio/unidad-11.mp3", sda: "sda-presentacion.html" },
-  { n: 12, titulo: "Pintando Granada",                  centro: "Componer e interpretar una creación musical",                 audio: "audio/unidad-12.mp3" },
+  { n: 12, titulo: "Pintando Granada",                  centro: "Componer e interpretar una creación musical",                 audio: "audio/unidad-12.wav" },
 ];
 
 /* ---------- Reproductor compartido ---------- */
